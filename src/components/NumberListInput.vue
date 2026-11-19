@@ -8,6 +8,7 @@
             :value="value"
             @focus="onFocus"
             @blur="onBlur"
+            data-turbo="false"
     >
 </template>
 

@@ -7,6 +7,7 @@
             autocomplete="off"
             title="Spieler Score"
             @keyup="focusNextInput"
+            data-turbo="false"
     >
 </template>
 
