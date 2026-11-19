@@ -15,9 +15,19 @@ export default {
         BegegnungsErfassung
     },
     data() {
+        let begegnungData = document.getElementById('begegnung-data');
+        if (begegnungData && begegnungData.textContent) {
+            try {
+                let data = JSON.parse(begegnungData.textContent);
+                return {
+                    data: data
+                }
+            } catch (error) {
+                console.error('Failed to parse JSON from script tag:', error)
+            }
+        }
         return {
-            // eslint-disable-next-line
-            data: data // aus globaler Variable
+            data: { }
         }
     }
 }
