@@ -150,7 +150,7 @@ select.loser { }
 
 select.tl_select.unsetwidth
 {
-    max-width: 12rem;
+    width: 12rem;
     overflow: clip;
     text-overflow: ellipsis;
 }
