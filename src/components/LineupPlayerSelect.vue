@@ -1,7 +1,7 @@
 <template>
     <div class="linup-player">
         <span class="slot">{{ suffix }}{{ slotNumber }}</span>
-        <select v-model="selected" :name="selectname" class="tl_select unsetwidth" :disabled="disabled" data-turbo="false">
+        <select v-model="selected" :name="selectname" class="tl_select unsetwidth" :disabled="disabled">
             <option
                 v-for="a in available" :value="a.id"
                 :key="'player_'+a.id"

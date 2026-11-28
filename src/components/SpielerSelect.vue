@@ -6,7 +6,6 @@
             v-model="selected"  v-bind:class="{ double: isDouble, winner: isWinner, loser: isLoser }"
             :name="selectname" tabindex="-1"
             :disabled="disabled"
-            data-turbo="false"
         >
             <option
                 v-for="lineupindex in team.lineup.length"
@@ -21,7 +20,6 @@
             v-model="selected2" v-bind:class="{ double: isDouble, winner: isWinner, loser: isLoser }"
             :name="selectname2" tabindex="-1"
             :disabled="disabled"
-            data-turbo="false"
         >
             <option
                 v-for="lineupindex in team.lineup.length"

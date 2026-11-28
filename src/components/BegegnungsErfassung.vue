@@ -1,5 +1,5 @@
 <template ref="app">
-    <div class="vue_app_wrapper" data-turbo="false">
+    <div class="vue_app_wrapper">
         <Aufstellung :showspielerpass="showspielerpass" :disabled="disabled"></Aufstellung>
         <div class="showspielerpasscheckbox">
             <input type="checkbox" id="showspielerpass" v-model="showspielerpass">
@@ -7,8 +7,8 @@
         </div>
         <ResultsTable :showspielerpass="showspielerpass" :disabled="disabled"></ResultsTable>
         <HighlightsEntry :showspielerpass="showspielerpass" :disabled="disabled"></HighlightsEntry>
-        <div class="widget" data-turbo="false">
-            <input type="hidden" name="vue_app" id="ctrl_vue_app" class="tl_text tl_custom_widget" data-turbo="false" v-model="dataToSubmit">
+        <div class="widget">
+            <input type="hidden" name="vue_app" id="ctrl_vue_app" class="tl_text tl_custom_widget" v-model="dataToSubmit">
         </div>
 
     </div>
