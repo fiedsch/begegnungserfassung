@@ -18,7 +18,7 @@
 
 import Aufstellung from './Aufstellung.vue'
 import ResultsTable from './ResultsTable.vue'
-import HighlightsEntry from './HighlightsEntry'
+import HighlightsEntry from './HighlightsEntry.vue'
 
 export default {
     name: 'begegnungs-erfassung',
